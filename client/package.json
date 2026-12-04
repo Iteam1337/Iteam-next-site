@@ -59,6 +59,7 @@
     "tailwindcss": "^3.4.19"
   },
   "resolutions": {
-    "micromatch": "^4.0.8"
+    "micromatch": "^4.0.8",
+    "yaml": "^2.8.3"
   }
 }
