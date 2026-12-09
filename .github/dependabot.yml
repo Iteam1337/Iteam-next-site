@@ -24,6 +24,10 @@ updates:
       # 0.2+ requires Prettier 3; the commit hook still runs Prettier 2.
       - dependency-name: prettier-plugin-tailwindcss
         versions: ['>=0.2.0']
+      # 3.2+ reorders utilities in the generated CSS, so conflicting classes
+      # (e.g. tw-mb-0 vs the tw-mb-6 default in Typography) resolve differently.
+      - dependency-name: tailwindcss
+        versions: ['>=3.2.0']
       # Major upgrades need a planned migration, not a Dependabot PR.
       - dependency-name: '*'
         update-types: ['version-update:semver-major']
